@@ -1,0 +1,48 @@
+@import url("https://fonts.googleapis.com/css2?family=Nunito:wght@700;800&display=swap");
+
+body {
+  margin: 0;
+  font-family: "Nunito", Arial, sans-serif;
+  color: #4b4b4b;
+  background:white;
+}
+
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 12px 30px;
+  background: white;
+  border-bottom: 2px solid #e5e5e5;
+}
+
+.logo {
+  font-size: 32px;
+  font-weight: 800;
+  color: hwb(94 1% 20%);
+  text-decoration: none;
+}
+
+.nav-links a {
+  color: #afafaf;
+  text-decoration: none;
+  font-weight: 800;
+  padding: 10px 14px;
+  margin-left: 6px;
+  border-radius: 12px;
+}
+
+.nav-links a:hover {
+  background: #f7f7f7;
+}
+
+.nav-links a.active {
+  color: #1cb0f6;
+  background: #ddf4ff;
+}
+
+main {
+  padding: 40px 30px;
+}
